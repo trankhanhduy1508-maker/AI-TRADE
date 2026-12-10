@@ -130,3 +130,13 @@ Một hạng mục chỉ coi là xong khi:
 - Không vi phạm giới hạn cứng.
 - Có test/verification evidence tương ứng với loại task.
 - Status đã cập nhật khi task làm thay đổi trạng thái dự án.
+
+## Founder-wide product-only execution rule (mandatory)
+
+Before delegated work, read the canonical policy at:
+- Repository: trankhanhduy1508-maker/cws-portal
+- Ref: main
+- File: FOUNDER_EXECUTION_RULE_NO_REPORT_ONLY.md
+- Protocol: FOUNDER_INTENT_PROTOCOL.md §18.C
+
+Founder delegates the final product/outcome, not task management. Keep Spec, Plan, Harness, checklists, sequencing, TODOs and technical decomposition internal. Execute all authorized and feasible work, test/fix/verify it, and store durable evidence in GitHub. Do not present next-step lists, roadmaps, progress reports, status tables or handoff prompts unless Founder explicitly asks. Do not ask Founder to choose the next ordinary technical task. Final responses report only the usable verified result and truthful acceptance state. If genuinely blocked after valid alternatives, state only the exact unmet result and blocker, not a roadmap. Never claim unverified success or hide material risk.
